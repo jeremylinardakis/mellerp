@@ -1,4 +1,455 @@
 {
+  "15544097964068": {
+    "title": "OG MELLOW EMBROIDERED HOOD - GREEN",
+    "handle": "og-embroidered-hoodie-green",
+    "variants": {
+      "68273234051108": false,
+      "68273234083876": false,
+      "68273234116644": true,
+      "68273234149412": false,
+      "68273234182180": false
+    }
+  },
+  "15544097996836": {
+    "title": "OG MELLOW EMBROIDERED HOOD - SLATE",
+    "handle": "og-embroidered-hoodie-slate",
+    "variants": {
+      "68273234214948": false,
+      "68273234247716": true,
+      "68273234280484": false,
+      "68273234313252": false,
+      "68273234346020": false
+    }
+  },
+  "15544098062372": {
+    "title": "OG MELLOW EMBROIDERED HOOD - DARK GREEN",
+    "handle": "og-embroidered-hoodie-dark-green",
+    "variants": {
+      "68273234542628": false,
+      "68273234575396": false,
+      "68273234608164": false,
+      "68273234640932": false,
+      "68273234673700": false
+    }
+  },
+  "15544098029604": {
+    "title": "OG MELLOW EMBROIDERED HOOD - LAVENDER",
+    "handle": "og-embroidered-hoodie-lavender",
+    "variants": {
+      "68273234378788": false,
+      "68273234411556": false,
+      "68273234444324": false,
+      "68273234477092": false,
+      "68273234509860": false
+    }
+  },
+  "15544098095140": {
+    "title": "OG MELLOW MONOTONE HOOD - OLIVE",
+    "handle": "og-monotone-hood-olive",
+    "variants": {
+      "68273234706468": true,
+      "68273234739236": false,
+      "68273234772004": false,
+      "68273234804772": false,
+      "68273234837540": false
+    }
+  },
+  "15544098160676": {
+    "title": "OG MELLOW METALLIC THREAD HOOD - FADED BLUE",
+    "handle": "og-metallic-thread-hood-faded-blue",
+    "variants": {
+      "68273235034148": false,
+      "68273235066916": true,
+      "68273235099684": true,
+      "68273235132452": false,
+      "68273235165220": false,
+      "68273235197988": false
+    }
+  },
+  "15544098127908": {
+    "title": "OG MELLOW MONOTONE HOOD - BLACK",
+    "handle": "og-monotone-hood-black",
+    "variants": {
+      "68273234870308": true,
+      "68273234903076": true,
+      "68273234935844": false,
+      "68273234968612": false,
+      "68273235001380": true
+    }
+  },
+  "15544098193444": {
+    "title": "OG MELLOW METALLIC THREAD HOOD - BLACK",
+    "handle": "og-metallic-thread-hood-black",
+    "variants": {
+      "68273235230756": false,
+      "68273235263524": true,
+      "68273235296292": false,
+      "68273235329060": true,
+      "68273235361828": true,
+      "68273235394596": false
+    }
+  },
+  "15544098258980": {
+    "title": "OG MELLOW MIDWEIGHT HOOD - GREY HEATHER",
+    "handle": "og-lightweight-hood-stone-gray",
+    "variants": {
+      "68273235591204": true,
+      "68273235623972": true,
+      "68273235656740": false,
+      "68273235689508": false,
+      "68273235722276": true
+    }
+  },
+  "15544098226212": {
+    "title": "OG MELLOW MIDWEIGHT HOOD - HONEYDEW",
+    "handle": "og-lightweight-hood-honeydew",
+    "variants": {
+      "68273235427364": false,
+      "68273235460132": false,
+      "68273235492900": false,
+      "68273235525668": false,
+      "68273235558436": true
+    }
+  },
+  "15544098291748": {
+    "title": "OG MELLOW MIDWEIGHT HOOD - CLAY",
+    "handle": "og-lightweight-hood-clay",
+    "variants": {
+      "68273235755044": true,
+      "68273235787812": true,
+      "68273235820580": false,
+      "68273235853348": false,
+      "68273235886116": false,
+      "68273235918884": false
+    }
+  },
+  "15544098324516": {
+    "title": "OG MELLOW MIDWEIGHT HOOD - BLACK",
+    "handle": "og-lightweight-hood-black",
+    "variants": {
+      "68273235951652": true,
+      "68273235984420": true,
+      "68273236017188": false,
+      "68273236049956": false,
+      "68273236082724": false
+    }
+  },
+  "15544098422820": {
+    "title": "OG MELLOW 3M\u2122 CREW - BLACK",
+    "handle": "copy-of-og-mellow-crew-black",
+    "variants": {
+      "68273236312100": true,
+      "68273236344868": true,
+      "68273236377636": true,
+      "68273236410404": true,
+      "68273236443172": true
+    }
+  },
+  "15544098357284": {
+    "title": "OG MELLOW 3M\u2122 CREW - ALPINE GREEN",
+    "handle": "copy-of-3m-og-crew-alpine-green",
+    "variants": {
+      "68273236115492": true,
+      "68273236148260": true,
+      "68273236181028": false,
+      "68273236213796": true,
+      "68273236246564": true
+    }
+  },
+  "15544098455588": {
+    "title": "OG MELLOW CREW - HEATHER",
+    "handle": "og-mellow-crew-heather",
+    "variants": {
+      "68273236475940": true,
+      "68273236508708": true,
+      "68273236541476": true,
+      "68273236574244": false,
+      "68273236607012": true
+    }
+  },
+  "15544098521124": {
+    "title": "OG MELLOW CREW - TOBACCO",
+    "handle": "og-mellow-crew-tobacco",
+    "variants": {
+      "68273236803620": true,
+      "68273236836388": false,
+      "68273236869156": true,
+      "68273236901924": false,
+      "68273236934692": true
+    }
+  },
+  "15544098488356": {
+    "title": "OG MELLOW CREW - BLACK",
+    "handle": "og-mellow-crew-black",
+    "variants": {
+      "68273236639780": false,
+      "68273236672548": true,
+      "68273236705316": false,
+      "68273236738084": false,
+      "68273236770852": false
+    }
+  },
+  "15544098553892": {
+    "title": "OG MELLOW CREW - SUNSET ORANGE",
+    "handle": "og-mellow-crew-sunset-orange",
+    "variants": {
+      "68273236967460": true,
+      "68273237000228": true,
+      "68273237032996": false,
+      "68273237065764": true,
+      "68273237098532": true
+    }
+  },
+  "15544098586660": {
+    "title": "OG MELLOW LS TEE - ARMY",
+    "handle": "og-logo-ls-t-shirt-army",
+    "variants": {
+      "68273237131300": true,
+      "68273237164068": true,
+      "68273237196836": false,
+      "68273237229604": false,
+      "68273237262372": false,
+      "68273237295140": false
+    }
+  },
+  "15544098619428": {
+    "title": "OG MELLOW LS TEE - STONE",
+    "handle": "og-logo-ls-t-shirt-stone",
+    "variants": {
+      "68273237327908": true,
+      "68273237360676": true,
+      "68273237393444": false,
+      "68273237426212": false,
+      "68273237458980": true,
+      "68273237491748": false
+    }
+  },
+  "15544098652196": {
+    "title": "OG MELLOW LS TEE - YELLOW JASMINE",
+    "handle": "og-logo-ls-t-shirt-yellow-jasmine",
+    "variants": {
+      "68273237524516": true,
+      "68273237557284": true,
+      "68273237590052": true,
+      "68273237622820": true,
+      "68273237655588": true,
+      "68273237688356": false
+    }
+  },
+  "15544098684964": {
+    "title": "OG MELLOW 3M\u2122 TEE - COORS BLUE",
+    "handle": "copy-of-3m-og-tee-coors-blue",
+    "variants": {
+      "68273237721124": true,
+      "68273237753892": true,
+      "68273237786660": false,
+      "68273237819428": true,
+      "68273237852196": false
+    }
+  },
+  "15544098717732": {
+    "title": "OG MELLOW 3M\u2122 TEE - PATCHOULI",
+    "handle": "3m-og-tee-patchouli",
+    "variants": {
+      "68273237884964": false,
+      "68273237917732": true,
+      "68273237950500": false,
+      "68273237983268": false,
+      "68273238016036": false
+    }
+  },
+  "15544098750500": {
+    "title": "OG MELLOW 3M\u2122 TEE - VINTAGE BLACK",
+    "handle": "3m-og-tee-black",
+    "variants": {
+      "68273238048804": true,
+      "68273238081572": false,
+      "68273238114340": false,
+      "68273238147108": false,
+      "68273238179876": false
+    }
+  },
+  "15544098848804": {
+    "title": "OG MELLOW MONOTONE TEE - BLUE",
+    "handle": "copy-of-og-mellow-monotone-tee-blue",
+    "variants": {
+      "68273238474788": true,
+      "68273238507556": false,
+      "68273238540324": false,
+      "68273238573092": false,
+      "68273238605860": false
+    }
+  },
+  "15544098783268": {
+    "title": "OG MELLOW 3M\u2122 TEE - WHITE",
+    "handle": "3m-og-tee-white",
+    "variants": {
+      "68273238212644": true,
+      "68273238245412": true,
+      "68273238278180": true,
+      "68273238310948": true,
+      "68273238343716": false
+    }
+  },
+  "15544098881572": {
+    "title": "OG MELLOW MONOTONE TEE - YELLOW",
+    "handle": "copy-of-og-mellow-monotone-tee-blue-1",
+    "variants": {
+      "68273238638628": true,
+      "68273238671396": true,
+      "68273238704164": false,
+      "68273238736932": false,
+      "68273238769700": false
+    }
+  },
+  "15544098914340": {
+    "title": "OG MELLOW MONOTONE TEE - LINT",
+    "handle": "og-mellow-tee-monotone",
+    "variants": {
+      "68273238802468": true,
+      "68273238835236": false,
+      "68273238868004": false,
+      "68273238900772": false,
+      "68273238933540": false
+    }
+  },
+  "15544098947108": {
+    "title": "OG MELLOW MONOTONE TEE - WASHED BLACK",
+    "handle": "og-mellow-monotone-tee-black",
+    "variants": {
+      "68273238966308": true,
+      "68273238999076": false,
+      "68273239031844": false,
+      "68273239064612": false,
+      "68273239097380": false
+    }
+  },
+  "15544098979876": {
+    "title": "OG MELLOW EMBROIDERED TEE - MARSHMALLOW",
+    "handle": "og-logo-ss-t-shirt-marshmallow",
+    "variants": {
+      "68273239130148": false,
+      "68273239162916": false,
+      "68273239195684": false,
+      "68273239228452": false,
+      "68273239261220": false,
+      "68273239293988": false
+    }
+  },
+  "15544099012644": {
+    "title": "OG MELLOW EMBROIDERED TEE - VINTAGE BLACK",
+    "handle": "og-logo-ss-t-shirt-pirate-black",
+    "variants": {
+      "68273239326756": false,
+      "68273239359524": false,
+      "68273239392292": false,
+      "68273239425060": false,
+      "68273239457828": false,
+      "68273239490596": false
+    }
+  },
+  "15544099110948": {
+    "title": "OG MELLOW EMBROIDERED TEE - TULIP",
+    "handle": "og-logo-ss-t-shirt-tulip",
+    "variants": {
+      "68273240113188": false,
+      "68273240145956": false,
+      "68273240178724": false,
+      "68273240211492": false,
+      "68273240244260": false,
+      "68273240277028": false
+    }
+  },
+  "15544099045412": {
+    "title": "OG MELLOW EMBROIDERED TEE - WINE",
+    "handle": "og-logo-ss-t-shirt-wine",
+    "variants": {
+      "68273239523364": false,
+      "68273239556132": false,
+      "68273239588900": false,
+      "68273239621668": false,
+      "68273239654436": false,
+      "68273239687204": false
+    }
+  },
+  "15544099143716": {
+    "title": "OG MELLOW TEE - SLATE",
+    "handle": "og-mellow-tee-slate",
+    "variants": {
+      "68273240309796": false,
+      "68273240342564": true,
+      "68273240375332": false,
+      "68273240408100": false,
+      "68273240440868": false,
+      "68273240473636": false,
+      "68273240506404": false,
+      "68273240539172": false,
+      "68273240571940": false,
+      "68273240604708": false,
+      "68273240637476": false,
+      "68273240670244": false,
+      "68273240703012": false,
+      "68273240735780": false,
+      "68273240768548": false,
+      "68273240801316": false,
+      "68273240834084": false,
+      "68273240866852": false,
+      "68273240899620": false,
+      "68273240932388": false
+    }
+  },
+  "15544099209252": {
+    "title": "OG MELLOW TEE - SKY BLUE",
+    "handle": "mellow-tee-sky-blue",
+    "variants": {
+      "68273240997924": false,
+      "68273241030692": false,
+      "68273241063460": false,
+      "68273241096228": true,
+      "68273241128996": false,
+      "68273241161764": false,
+      "68273241194532": false,
+      "68273241227300": true,
+      "68273241260068": false,
+      "68273241292836": false,
+      "68273241325604": false,
+      "68273241358372": true,
+      "68273241391140": false,
+      "68273241423908": false,
+      "68273241456676": false,
+      "68273241489444": false,
+      "68273241522212": false,
+      "68273241554980": false,
+      "68273241587748": false,
+      "68273241620516": false
+    }
+  },
+  "15544099242020": {
+    "title": "OG MELLOW TEE - MELLOW YELLOW",
+    "handle": "og-mellow-tee-mellow-yellow",
+    "variants": {
+      "68273241653284": false,
+      "68273241686052": false,
+      "68273241718820": true,
+      "68273241751588": false,
+      "68273241784356": false,
+      "68273241817124": false,
+      "68273241849892": false,
+      "68273241882660": false,
+      "68273241915428": false,
+      "68273241948196": false,
+      "68273241980964": false,
+      "68273242013732": false,
+      "68273242046500": false,
+      "68273242079268": false,
+      "68273242112036": true,
+      "68273242144804": false,
+      "68273242177572": false,
+      "68273242210340": false,
+      "68273242243108": true,
+      "68273242275876": false
+    }
+  },
   "15455432933412": {
     "title": "DUCK TAPE SS TEE - BROWN",
     "handle": "duck-tape-ss-tee-brown",
@@ -255,7 +706,7 @@
     "handle": "mellow-skull-ss-tee-black-copy",
     "variants": {
       "44757881487402": true,
-      "44757881520170": true,
+      "44757881520170": false,
       "44757881552938": false,
       "44757881585706": false,
       "44757881618474": false,
@@ -821,42 +1272,6 @@
       "42502424395818": false
     }
   },
-  "7531677417514": {
-    "title": "OG LOGO LS T-SHIRT - STONE",
-    "handle": "og-logo-ls-t-shirt-stone",
-    "variants": {
-      "42502373081130": false,
-      "42502373113898": false,
-      "42502373146666": false,
-      "42502373179434": false,
-      "42502373212202": false,
-      "42502373244970": false
-    }
-  },
-  "7531662278698": {
-    "title": "OG LOGO LS T-SHIRT - ARMY",
-    "handle": "og-logo-ls-t-shirt-army",
-    "variants": {
-      "42502358663210": true,
-      "42502358695978": false,
-      "42502358728746": false,
-      "42502358761514": false,
-      "42502358794282": false,
-      "42502358827050": false
-    }
-  },
-  "7531590254634": {
-    "title": "OG LOGO LS T-SHIRT - YELLOW JASMINE",
-    "handle": "og-logo-ls-t-shirt-yellow-jasmine",
-    "variants": {
-      "42502149046314": false,
-      "42502149079082": false,
-      "42502149111850": false,
-      "42502149144618": false,
-      "42502149177386": false,
-      "42502149210154": false
-    }
-  },
   "7530956062762": {
     "title": "SUN HOOD  - BROWN",
     "handle": "sun-hood-brown",
@@ -950,78 +1365,6 @@
       "42102270296106": false,
       "42102270328874": false,
       "42102270361642": false
-    }
-  },
-  "7468356665386": {
-    "title": "OG METALLIC THREAD HOOD  - FADED BLUE",
-    "handle": "og-metallic-thread-hood-faded-blue",
-    "variants": {
-      "42102265315370": false,
-      "42102265348138": false,
-      "42102265380906": false,
-      "42102265413674": false,
-      "42102265446442": false,
-      "42102265479210": false
-    }
-  },
-  "7468354502698": {
-    "title": "OG METALLIC THREAD HOOD  - BLACK",
-    "handle": "og-metallic-thread-hood-black",
-    "variants": {
-      "42102261710890": false,
-      "42102261743658": false,
-      "42102261776426": false,
-      "42102261809194": false,
-      "42102261841962": false,
-      "42102261874730": false
-    }
-  },
-  "7468350210090": {
-    "title": "OG LOGO SS T-SHIRT - MARSHMALLOW",
-    "handle": "og-logo-ss-t-shirt-marshmallow",
-    "variants": {
-      "42102240641066": false,
-      "42102240673834": false,
-      "42102240706602": false,
-      "42102240739370": false,
-      "42102240772138": false,
-      "42102240804906": false
-    }
-  },
-  "7468343951402": {
-    "title": "OG LOGO SS T-SHIRT - TULIP",
-    "handle": "og-logo-ss-t-shirt-tulip",
-    "variants": {
-      "42102226288682": false,
-      "42102226321450": false,
-      "42102226354218": false,
-      "42102226386986": false,
-      "42102226419754": false,
-      "42102226452522": false
-    }
-  },
-  "7468344246314": {
-    "title": "OG LOGO SS T-SHIRT - WINE",
-    "handle": "og-logo-ss-t-shirt-wine",
-    "variants": {
-      "42102227763242": false,
-      "42102227796010": false,
-      "42102227828778": false,
-      "42102227861546": false,
-      "42102227894314": false,
-      "42102227927082": false
-    }
-  },
-  "7468348571690": {
-    "title": "OG LOGO SS T-SHIRT - VINTAGE BLACK",
-    "handle": "og-logo-ss-t-shirt-pirate-black",
-    "variants": {
-      "42102238150698": false,
-      "42102238183466": false,
-      "42102238216234": false,
-      "42102238249002": false,
-      "42102238281770": false,
-      "42102238314538": false
     }
   },
   "7442913198122": {
@@ -1171,51 +1514,6 @@
     "handle": "all-over-print-camo-6-panel-strapback-hat-moss",
     "variants": {
       "42005235269674": true
-    }
-  },
-  "7310144372778": {
-    "title": "OG LOGO MIDWEIGHT HOOD - BLACK",
-    "handle": "og-lightweight-hood-black",
-    "variants": {
-      "41651264716842": false,
-      "41651264749610": false,
-      "41651264782378": false,
-      "41651264815146": false,
-      "41651264847914": false
-    }
-  },
-  "7310147977258": {
-    "title": "OG LOGO MIDWEIGHT HOOD - HONEYDEW",
-    "handle": "og-lightweight-hood-honeydew",
-    "variants": {
-      "41651295682602": false,
-      "41651295715370": false,
-      "41651295748138": false,
-      "41651295780906": false,
-      "41651295813674": true
-    }
-  },
-  "7310150271018": {
-    "title": "OG LOGO MIDWEIGHT HOOD - GREY HEATHER",
-    "handle": "og-lightweight-hood-stone-gray",
-    "variants": {
-      "41651313606698": true,
-      "41651313639466": false,
-      "41651313672234": false,
-      "41651313705002": false,
-      "41651313737770": true
-    }
-  },
-  "7310152237098": {
-    "title": "OG LOGO MIDWEIGHT HOOD - CLAY",
-    "handle": "og-lightweight-hood-clay",
-    "variants": {
-      "41651359973418": false,
-      "41651360006186": false,
-      "41651360038954": false,
-      "41651360071722": false,
-      "41651360104490": false,
-      "41888769343530": false
     }
   },
   "7310156136490": {
@@ -1395,19 +1693,8 @@
       "41492963819562": false
     }
   },
-  "7016744288298": {
-    "title": "OG MONOTONE HOOD  - BLACK",
-    "handle": "og-monotone-hood-black",
-    "variants": {
-      "40777954000938": false,
-      "40777954033706": false,
-      "40777954066474": false,
-      "40777954099242": false,
-      "40777954132010": false
-    }
-  },
   "7016741961770": {
-    "title": "OG MONOTONE HOOD  - CLOUD",
+    "title": "OG MELLOW MONOTONE HOOD - CLOUD",
     "handle": "og-monotone-hood-cloud",
     "variants": {
       "40777951150122": false,
@@ -1415,17 +1702,6 @@
       "40777951215658": false,
       "40777951248426": false,
       "40777951281194": false
-    }
-  },
-  "7016743469098": {
-    "title": "OG MONOTONE HOOD - OLIVE",
-    "handle": "og-monotone-hood-olive",
-    "variants": {
-      "40777952854058": false,
-      "40777952886826": false,
-      "40777952919594": false,
-      "40777952952362": false,
-      "40777952985130": false
     }
   },
   "6950840991786": {
@@ -1537,72 +1813,6 @@
       "32435590266922": false
     }
   },
-  "6932208091178": {
-    "title": "3M\u2122 OG Tee - White",
-    "handle": "3m-og-tee-white",
-    "variants": {
-      "40534743253034": false,
-      "40534743285802": false,
-      "40534743318570": false,
-      "40534743351338": false,
-      "40534743384106": false
-    }
-  },
-  "6932162904106": {
-    "title": "3M\u2122 OG Crew - Alpine Green",
-    "handle": "copy-of-3m-og-crew-alpine-green",
-    "variants": {
-      "40534577512490": false,
-      "40534577545258": false,
-      "40534577578026": false,
-      "40534577610794": false,
-      "40534577643562": false
-    }
-  },
-  "6932161921066": {
-    "title": "3M\u2122 OG Tee - Coors Blue",
-    "handle": "copy-of-3m-og-tee-coors-blue",
-    "variants": {
-      "40534576398378": false,
-      "40534576431146": false,
-      "40534576463914": false,
-      "40534576496682": false,
-      "40534576529450": false
-    }
-  },
-  "6932161396778": {
-    "title": "3M\u2122 OG Tee - Vintage Black",
-    "handle": "3m-og-tee-black",
-    "variants": {
-      "40534575677482": false,
-      "40534575710250": false,
-      "40534575743018": false,
-      "40534575775786": false,
-      "40534575808554": false
-    }
-  },
-  "6932155826218": {
-    "title": "3M\u2122 OG Crew - Black",
-    "handle": "copy-of-og-mellow-crew-black",
-    "variants": {
-      "40534552870954": false,
-      "40534552903722": false,
-      "40534552936490": false,
-      "40534552969258": false,
-      "40534553002026": false
-    }
-  },
-  "6932161757226": {
-    "title": "3M\u2122 OG Tee - Patchouli",
-    "handle": "3m-og-tee-patchouli",
-    "variants": {
-      "40534576103466": false,
-      "40534576136234": false,
-      "40534576169002": false,
-      "40534576201770": false,
-      "40534576234538": false
-    }
-  },
   "6919601291306": {
     "title": "All Over Grip Hoodie",
     "handle": "all-over-grip-hoodie",
@@ -1661,86 +1871,8 @@
       "40463866331178": false
     }
   },
-  "6909164650538": {
-    "title": "OG Mellow Tee - Slate",
-    "handle": "og-mellow-tee-slate",
-    "variants": {
-      "40463870427178": false,
-      "40463870459946": false,
-      "40463870492714": false,
-      "40463870525482": false,
-      "40463870558250": false,
-      "40463870591018": false,
-      "40463870623786": false,
-      "40463870656554": false,
-      "40463870689322": false,
-      "40463870722090": false,
-      "40463870754858": false,
-      "40463870787626": false,
-      "40463870820394": false,
-      "40463870853162": false,
-      "40463870885930": false,
-      "40463870918698": false,
-      "40463870951466": false,
-      "40463870984234": false,
-      "40463871017002": false,
-      "40463871049770": false
-    }
-  },
-  "6909165010986": {
-    "title": "OG Mellow Tee - Mellow Yellow",
-    "handle": "og-mellow-tee-mellow-yellow",
-    "variants": {
-      "40463872327722": false,
-      "40463872360490": false,
-      "40463872393258": false,
-      "40463872426026": false,
-      "40463872458794": false,
-      "40463872491562": false,
-      "40463872524330": false,
-      "40463872557098": false,
-      "40463872589866": false,
-      "40463872622634": false,
-      "40463872655402": false,
-      "40463872688170": false,
-      "40463872720938": false,
-      "40463872753706": false,
-      "40463872786474": false,
-      "40463872819242": false,
-      "40463872852010": false,
-      "40463872884778": false,
-      "40463872917546": false,
-      "40463872950314": false
-    }
-  },
-  "6909165174826": {
-    "title": "OG Mellow Tee - Sky Blue",
-    "handle": "mellow-tee-sky-blue",
-    "variants": {
-      "40463874850858": false,
-      "40463874883626": false,
-      "40463874916394": false,
-      "40463874949162": false,
-      "40463874981930": false,
-      "40463875014698": false,
-      "40463875047466": false,
-      "40463875080234": false,
-      "40463875113002": false,
-      "40463875145770": false,
-      "40463875178538": false,
-      "40463875211306": false,
-      "40463875244074": false,
-      "40463875276842": false,
-      "40463875309610": false,
-      "40463875342378": false,
-      "40463875375146": false,
-      "40463875407914": false,
-      "40463875440682": false,
-      "40463875473450": false
-    }
-  },
   "6909164355626": {
-    "title": "OG Mellow Tee - Grass",
+    "title": "OG MELLOW TEE - GRASS",
     "handle": "og-mellow-tee-grass",
     "variants": {
       "40463868526634": false,
@@ -1763,83 +1895,6 @@
       "40463869083690": false,
       "40463869116458": false,
       "40463869149226": false
-    }
-  },
-  "6909067952170": {
-    "title": "OG Mellow Crew - Black",
-    "handle": "og-mellow-crew-black",
-    "variants": {
-      "40463599468586": false,
-      "40463599599658": false,
-      "40463599730730": false,
-      "40463599861802": false,
-      "40463599992874": false
-    }
-  },
-  "6909068050474": {
-    "title": "OG Mellow Crew - Tobacco",
-    "handle": "og-mellow-crew-tobacco",
-    "variants": {
-      "40463600287786": false,
-      "40463600418858": false,
-      "40463600549930": false,
-      "40463600681002": false,
-      "40463600812074": false
-    }
-  },
-  "6909068312618": {
-    "title": "OG Mellow Crew - Heather",
-    "handle": "og-mellow-crew-heather",
-    "variants": {
-      "40463601762346": false,
-      "40463601893418": false,
-      "40463602024490": false,
-      "40463602155562": false,
-      "40463602286634": false
-    }
-  },
-  "6909068148778": {
-    "title": "OG Mellow Crew - Sunset Orange",
-    "handle": "og-mellow-crew-sunset-orange",
-    "variants": {
-      "40463601008682": false,
-      "40463601139754": false,
-      "40463601270826": false,
-      "40463601401898": false,
-      "40463601532970": false
-    }
-  },
-  "6906515619882": {
-    "title": "OG Embroidered Hoodie - Dark Green",
-    "handle": "og-embroidered-hoodie-dark-green",
-    "variants": {
-      "40455700316202": false,
-      "40455700348970": false,
-      "40455700381738": false,
-      "40455700414506": false,
-      "40455700447274": false
-    }
-  },
-  "6906516733994": {
-    "title": "OG Embroidered Hoodie - Slate",
-    "handle": "og-embroidered-hoodie-slate",
-    "variants": {
-      "40455702249514": false,
-      "40455702282282": false,
-      "40455702315050": false,
-      "40455702347818": false,
-      "40455702380586": false
-    }
-  },
-  "6906516897834": {
-    "title": "OG Embroidered Hoodie - Lavender",
-    "handle": "og-embroidered-hoodie-lavender",
-    "variants": {
-      "40455702577194": false,
-      "40455702609962": false,
-      "40455702642730": false,
-      "40455702675498": false,
-      "40455702708266": false
     }
   },
   "6893656735786": {
@@ -1951,50 +2006,6 @@
       "32435466797098": false
     }
   },
-  "6655414992938": {
-    "title": "OG Mellow Monotone Tee - Yellow",
-    "handle": "copy-of-og-mellow-monotone-tee-blue-1",
-    "variants": {
-      "39560355381290": false,
-      "39560355414058": false,
-      "39560355446826": false,
-      "39560355479594": false,
-      "39560355512362": false
-    }
-  },
-  "6658124349482": {
-    "title": "OG Mellow Monotone Tee - Washed Black",
-    "handle": "og-mellow-monotone-tee-black",
-    "variants": {
-      "39567560245290": false,
-      "39567560278058": false,
-      "39567560310826": false,
-      "39567560343594": false,
-      "39567560376362": false
-    }
-  },
-  "6649983828010": {
-    "title": "OG Mellow Monotone Tee - Lint",
-    "handle": "og-mellow-tee-monotone",
-    "variants": {
-      "39546271137834": false,
-      "39546271170602": false,
-      "39546271203370": false,
-      "39546271236138": false,
-      "39546271268906": false
-    }
-  },
-  "6652892938282": {
-    "title": "OG Mellow Monotone Tee - Blue",
-    "handle": "copy-of-og-mellow-monotone-tee-blue",
-    "variants": {
-      "39553589149738": false,
-      "39553589182506": false,
-      "39553589215274": false,
-      "39553589248042": false,
-      "39553589280810": false
-    }
-  },
   "6786992537642": {
     "title": "OG Mellow Beanie - Sapphire / Midnight Purple",
     "handle": "og-mellow-beanie-sapphire-midnight-purple",
@@ -2042,19 +2053,8 @@
       "32435458998314": false
     }
   },
-  "6558631755818": {
-    "title": "OG Embroidered Hoodie Green",
-    "handle": "og-embroidered-hoodie-green",
-    "variants": {
-      "39357005955114": false,
-      "39357005987882": false,
-      "39357006020650": false,
-      "39357006053418": false,
-      "39357006086186": false
-    }
-  },
   "6554552500266": {
-    "title": "OG Embroidered Hoodie Black",
+    "title": "OG MELLOW EMBROIDERED HOOD - BLACK",
     "handle": "og-hoodie-black",
     "variants": {
       "39357010116650": false,
