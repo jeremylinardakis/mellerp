@@ -70,7 +70,7 @@
     "title": "OG MELLOW MONOTONE HOOD - BLACK",
     "handle": "og-monotone-hood-black",
     "variants": {
-      "68273234870308": true,
+      "68273234870308": false,
       "68273234903076": true,
       "68273234935844": false,
       "68273234968612": false,
@@ -82,7 +82,7 @@
     "handle": "og-metallic-thread-hood-black",
     "variants": {
       "68273235230756": false,
-      "68273235263524": true,
+      "68273235263524": false,
       "68273235296292": false,
       "68273235329060": true,
       "68273235361828": false,
@@ -142,7 +142,7 @@
       "68273236344868": true,
       "68273236377636": false,
       "68273236410404": false,
-      "68273236443172": true
+      "68273236443172": false
     }
   },
   "15544098357284": {
@@ -241,7 +241,7 @@
     "handle": "copy-of-3m-og-tee-coors-blue",
     "variants": {
       "68273237721124": true,
-      "68273237753892": true,
+      "68273237753892": false,
       "68273237786660": false,
       "68273237819428": false,
       "68273237852196": false
@@ -262,7 +262,7 @@
     "title": "OG MELLOW 3M\u2122 TEE - VINTAGE BLACK",
     "handle": "3m-og-tee-black",
     "variants": {
-      "68273238048804": true,
+      "68273238048804": false,
       "68273238081572": false,
       "68273238114340": false,
       "68273238147108": false,
@@ -287,7 +287,7 @@
       "68273238212644": true,
       "68273238245412": true,
       "68273238278180": false,
-      "68273238310948": true,
+      "68273238310948": false,
       "68273238343716": false
     }
   },
@@ -306,7 +306,7 @@
     "title": "OG MELLOW MONOTONE TEE - LINT",
     "handle": "og-mellow-tee-monotone",
     "variants": {
-      "68273238802468": true,
+      "68273238802468": false,
       "68273238835236": false,
       "68273238868004": false,
       "68273238900772": false,
@@ -317,7 +317,7 @@
     "title": "OG MELLOW MONOTONE TEE - WASHED BLACK",
     "handle": "og-mellow-monotone-tee-black",
     "variants": {
-      "68273238966308": true,
+      "68273238966308": false,
       "68273238999076": false,
       "68273239031844": false,
       "68273239064612": false,
@@ -377,7 +377,7 @@
     "handle": "og-mellow-tee-slate",
     "variants": {
       "68273240309796": false,
-      "68273240342564": true,
+      "68273240342564": false,
       "68273240375332": false,
       "68273240408100": false,
       "68273240440868": false,
