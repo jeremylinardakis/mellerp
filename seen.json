@@ -1,4 +1,37 @@
 {
+  "15559800356900": {
+    "title": "MYSTERY BOX - TIER 3 (HOODIE \u002B LAYER \u002B TEE \u002B HAT)",
+    "handle": "mystery-box-tier-3-hoodie-layer-tee-hat",
+    "variants": {
+      "68336411213860": true,
+      "68336411246628": true,
+      "68336411279396": false,
+      "68336411312164": false,
+      "68336411344932": true
+    }
+  },
+  "15559800520740": {
+    "title": "MYSTERY BOX - TIER 1 (3 TEES)",
+    "handle": "mystery-box-tier-1-3-tees",
+    "variants": {
+      "68336411738148": true,
+      "68336411770916": true,
+      "68336411803684": true,
+      "68336411836452": false,
+      "68336411869220": true
+    }
+  },
+  "15559800487972": {
+    "title": "MYSTERY BOX - TIER 2 (2 TEES \u002B HEAVYWEIGHT)",
+    "handle": "mystery-box-tier-2-2-tees-heavyweight",
+    "variants": {
+      "68336411574308": true,
+      "68336411607076": true,
+      "68336411639844": true,
+      "68336411672612": true,
+      "68336411705380": true
+    }
+  },
   "15544097964068": {
     "title": "OG MELLOW EMBROIDERED HOOD - GREEN",
     "handle": "og-embroidered-hoodie-green",
@@ -59,7 +92,7 @@
     "handle": "og-metallic-thread-hood-faded-blue",
     "variants": {
       "68273235034148": false,
-      "68273235066916": true,
+      "68273235066916": false,
       "68273235099684": false,
       "68273235132452": false,
       "68273235165220": false,
@@ -150,7 +183,7 @@
     "handle": "copy-of-3m-og-crew-alpine-green",
     "variants": {
       "68273236115492": true,
-      "68273236148260": true,
+      "68273236148260": false,
       "68273236181028": false,
       "68273236213796": false,
       "68273236246564": true
@@ -183,7 +216,7 @@
     "handle": "og-mellow-crew-black",
     "variants": {
       "68273236639780": false,
-      "68273236672548": true,
+      "68273236672548": false,
       "68273236705316": false,
       "68273236738084": false,
       "68273236770852": false
@@ -488,7 +521,7 @@
       "67917855326244": false,
       "67917855359012": true,
       "67917855391780": true,
-      "67917855424548": true,
+      "67917855424548": false,
       "67917855457316": true,
       "67917855490084": false
     }
