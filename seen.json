@@ -229,7 +229,7 @@
       "68273236967460": true,
       "68273237000228": true,
       "68273237032996": false,
-      "68273237065764": true,
+      "68273237065764": false,
       "68273237098532": true
     }
   },
@@ -1483,7 +1483,7 @@
     "title": "OG LOGO 5-PANEL SNAPBACK - RED ROCK",
     "handle": "og-logo-5-panel-snapback-red-rock",
     "variants": {
-      "42005220327466": true
+      "42005220327466": false
     }
   },
   "7442870796330": {
