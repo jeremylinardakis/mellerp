@@ -127,7 +127,7 @@
     "handle": "og-lightweight-hood-stone-gray",
     "variants": {
       "68273235591204": true,
-      "68273235623972": true,
+      "68273235623972": false,
       "68273235656740": false,
       "68273235689508": false,
       "68273235722276": false
@@ -262,7 +262,7 @@
     "handle": "og-logo-ls-t-shirt-yellow-jasmine",
     "variants": {
       "68273237524516": true,
-      "68273237557284": true,
+      "68273237557284": false,
       "68273237590052": false,
       "68273237622820": false,
       "68273237655588": false,
